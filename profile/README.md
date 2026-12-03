@@ -19,7 +19,7 @@ We like breaking things and occasionally fixing them.
 ## Our Standards
 
 - Break things to understand them.
-- Build and experiment .
+- Build and experiment.
 - Automate stuff
 - Keep our work open. (unless it's better to keep closed)
 - Hack responsibly (maybe)
