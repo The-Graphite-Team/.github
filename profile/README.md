@@ -2,7 +2,7 @@
 <h1 align="left">The Graphite Team</h1>
 
 
-### Breaking things, Building things, and Occasionally making things work.
+### Building things, Breaking things and Occasionally making things work.
 
 
 We chase bug bounties, Experiment with arbitrated AI , Build our own tools and frameworks and Develop our own Linux distribution(s)
