@@ -2,12 +2,10 @@
 <h1 align="left">The Graphite Team</h1>
 
 
-### Breaking things, building things, and occasionally making things work.
+### Breaking things, Building things, and Occasionally making things work.
 
 
-We chase bug bounties, experiment with arbitrated AI , building  tools and frameworks and are developing our own Linux distribution(s)
-
-We like breaking things and occasionally fixing them.
+We chase bug bounties, Experiment with arbitrated AI , Build our own tools and frameworks and Develop our own Linux distribution(s)
 
 ## What We Do
 
@@ -20,8 +18,8 @@ We like breaking things and occasionally fixing them.
 
 - Break things to understand them.
 - Build and experiment.
-- Automate stuff
+- Automate the repetitive.
 - Keep our work open. (unless it's better to keep closed)
-- Hack responsibly (maybe)
+- Hack responsibly. (maybe)
 
 ---
