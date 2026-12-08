@@ -20,6 +20,6 @@ We chase bug bounties, Experiment with arbitrated AI, Build our own tools and fr
 - Build and experiment.
 - Automate the repetitive.
 - Keep our work open. (unless it's better to keep closed)
-- Hack responsibly. (maybe)
+- Hack responsibly.
 
 ---
