@@ -5,7 +5,7 @@
 ### Building things, Breaking things and Occasionally making things work.
 
 
-We chase bug bounties, Experiment with arbitrated AI, Build our own tools and frameworks and Develop our own Linux distribution(s)
+We chase bug bounties, Experiment with arbitrated AI, Build our own tools and frameworks and Develop our own Linux distribution(s).
 
 ## What We Do
 
