@@ -12,6 +12,7 @@ We chase bug bounties, Experiment with arbitrated AI, Build our own tools and fr
 - **Security Research** — Bug bounties and vulnerability hunting.
 - **AI Experiments** — Exploring arbitrated AI.
 - **Linux Development** — We are Currently Building A Linux Distribution Called GraphiteOS (More Info To Come Soon)
+- **Roblox Development** — We are reventuring into Roblox development under the new 'The Graphite Team' name.
 - **Tooling & Frameworks** — Testing, and developer tools.
 
 ## Our Standards
